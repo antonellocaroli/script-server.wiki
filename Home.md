@@ -20,7 +20,7 @@ Example of the user interface during script execution:
 - Download of script output files
 - Admin page (admin.html) with script execution logs
 
-The features can be configured [per-script](https://github.com/bugy/script-server/wiki/Script-config) or for [the server](https://github.com/bugy/script-server/wiki/Server-configuration)
+The features can be configured [per-script](https://github.com/antonellocaroli/script-server/wiki/Script-config) or for [the server](https://github.com/bugy/script-server/wiki/Server-configuration)
 
 ## Requirements
 ### Server-side
